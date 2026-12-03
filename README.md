@@ -69,6 +69,7 @@ Principais limitações metodológicas do conjunto de dados:
 ├── README.md
 ├── requirements.txt
 ├── .gitignore
+├── Relatório de análise.pdf
 ├── data/
 │   └── .gitkeep
 ├── notebooks/
